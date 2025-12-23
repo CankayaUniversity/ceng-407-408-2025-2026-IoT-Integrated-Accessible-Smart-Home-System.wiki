@@ -142,7 +142,9 @@ Supported device categories include lighting systems, smart plugs, televisions, 
 
 ![End-to-End Control Flow](https://github.com/user-attachments/assets/d95facec-e06d-4944-9d2e-8fe1a3bbd174)
 
+**Figure 3:** System Sequence Diagram.
 
+This diagram illustrates that the process starts with the user gazing or blinking at the video source (camera); the captured image data is then transmitted to the Raspberry Pi 5 for processing. The Raspberry Pi analyzes this data ('Gaze & blink analysis') and identifies the user's interaction intent (navigation or selection) via the Event Engine and Intent Mapper modules. Once validated by the Control Interface, this intent is converted into a final control command and sent via the Raspberry Pi to the Controller unit in JSON format. In the final stage, the Controller processes this command to execute the physical action on the target IoT Device, completing the loop by providing physical feedback (such as a light turning on or a sound) to the user indicating that the operation is complete.
 
 ---
 
