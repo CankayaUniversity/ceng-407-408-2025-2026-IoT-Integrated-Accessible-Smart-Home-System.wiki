@@ -1,9 +1,9 @@
-**1. Overview**
+## 1. Overview
 
 The IoT Integrated Accessible Smart Home System enables users to control smart home devices through eye-tracking gestures such as looking left/right and short/long blinks.
 Manual command execution is also supported as an alternative control method.
 
-**2. Scope**
+## 2. Scope
 
 The system includes:
 
@@ -16,7 +16,7 @@ The system includes:
 * Smart home integrations (e.g., smart bulbs, smart plugs, Smart TVs)
   * Detected gestures are translated into commands that control supported smart home devices.
 
-**3. Target Users**
+## 3. Target Users
 
 * Users with limited hand mobility
   * Provides hands-free interaction for users who have difficulty using traditional input devices.
@@ -27,8 +27,9 @@ The system includes:
 * Anyone needing an alternative human–computer interaction method
   * Can be used by anyone seeking a different or more accessible interaction approach.
 
-**4. System Architecture**
-**4.1 Image Capture Layer**
+## 4. System Architecture
+
+## 4.1 Image Capture Layer
 
 * Reads video stream from an IP camera.
   * Continuously captures video data from a configurable IP camera source.
@@ -36,7 +37,7 @@ The system includes:
 * Processes frames on Raspberry Pi using OpenCV.
   * Each video frame is processed locally on the Raspberry Pi using OpenCV for efficiency.
 
-**4.2 Eye-Tracking & Gesture Layer**
+## 4.2 Eye-Tracking & Gesture Layer
 
 * Detects face, eyes, and iris using MediaPipe Face Mesh.
   * Uses MediaPipe Face Mesh to accurately locate facial features and eye landmarks.
@@ -47,7 +48,7 @@ The system includes:
 * Produces high-level events such as LOOK_LEFT, LOOK_RIGHT, SHORT_BLINK, LONG_BLINK.
   * Converts low-level detections into meaningful system events.
 
-**4.3 Smart Home Control Layer**
+## 4.3 Smart Home Control Layer
 
 * Maps gesture events to navigation or device-control actions.
   * Associates detected gestures with specific user interface or device commands.
@@ -58,7 +59,7 @@ The system includes:
 * Supports manual commands as a fallback control method.
   * Allows manual input when gesture-based control is unavailable or unsuitable.
 
-**5. Hardware Requirements**
+## 5. Hardware Requirements
 
 * Raspberry Pi 5 with network connectivity
   * Acts as the main processing unit for video analysis and device control.
@@ -74,7 +75,7 @@ The system includes:
 
    * Smart TV 
 
-**6. Software Requirements**
+## 6. Software Requirements
 
 * Raspberry Pi OS
   * Provides a stable and optimized operating system for the Raspberry Pi.
@@ -93,41 +94,41 @@ The system includes:
 
 * Optional IoT libraries (MQTT, REST/SDK depending on device brand)
 
-**7. Functional Requirements**
+## 7. Functional Requirements
 
-**7.1 Camera Input**
+## 7.1 Camera Input
 
 * Reads video from a configurable IP camera stream.
 
 * Displays an error message if the connection fails.
 
-**7.2 Face & Eye Detection**
+## 7.2 Face & Eye Detection
 
 * Detects a single user's face and extracts eye/iris landmarks.
 
-**7.3 Gaze Direction**
+## 7.3 Gaze Direction
 
 * Classifies gaze into LEFT, RIGHT, CENTER, UP, or DOWN.
 
 * Generates events when a gaze direction remains stable.
 
-**7.4 Blink Detection**
+## 7.4 Blink Detection
 
 * Recognizes short blinks as quick-action gestures.
 
 * Recognizes long blinks as confirmation gestures.
 
-**7.5 Debug Logging**
+## 7.5 Debug Logging
 
 * Periodically logs FPS, gaze state, and gesture events.
 
-**7.6 Optional GUI**
+## 7.6 Optional GUI
 
 * Displays the camera feed with overlay information.
 
 * Supports exit via keyboard.
 
-**7.7 Smart Home Interaction**
+## 7.7 Smart Home Interaction
 
 * Converts gestures into actions such as navigation or toggling devices.
 
@@ -135,13 +136,13 @@ The system includes:
 
 * Smart TV control may include channel switching, volume adjustment, or power toggling.
 
-**7.8 Manual Command Mode**
+## 7.8 Manual Command Mode
 
 * Allows users to issue commands manually through text input.
 
 * Useful for configuration or accessibility alternatives.
 
-**8. Non-Functional Requirements**
+## 8. Non-Functional Requirements
 
 * Provides real-time processing on Raspberry Pi.
 
@@ -153,7 +154,7 @@ The system includes:
 
 * Minimizes false gesture triggers.
 
-**9. Assumptions**
+## 9. Assumptions
 
 * Adequate lighting is present for stable eye tracking.
 
@@ -161,7 +162,7 @@ The system includes:
 
 * The user can perform basic gaze and blink gestures.
 
-**10. Constraints**
+## 10. Constraints
 
 * Optimized for Raspberry Pi 5 hardware.
 
