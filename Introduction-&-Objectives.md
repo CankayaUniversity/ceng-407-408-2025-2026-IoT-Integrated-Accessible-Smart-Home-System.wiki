@@ -1,9 +1,9 @@
-**Project Overview**
+## 1. Project Overview
 
 This project aims to design and implement an innovative home automation control system that leverages Internet of Things (IoT) technologies and computer vision for hands-free and accessible smart home interaction. This system is designed to provide independence and improved quality of life for individuals with motor disabilities, while also offering an innovative human-computer interaction paradigm for general users.
 The system enables users to control smart home devices through eye-tracking and gaze-based commands, eliminating the need for traditional physical interfaces such as switches or voice assistants.
 
-**Objectives**
+## 2. Objectives
 
 The main objectives of this project are:
 
@@ -12,7 +12,7 @@ The main objectives of this project are:
 * Create WiFi-enabled prototype devices (e.g., lights, fans, temperature controllers) that respond to gaze-based commands.
 * Design an accessible, low-cost, and reliable smart home control solution suitable for individuals with limited mobility and elderly users.
 
-**Scope**
+## 3. Scope
 
 The scope of this project includes:
 
@@ -21,14 +21,14 @@ The scope of this project includes:
 * Integration of prototype smart devices that can be wirelessly controlled through the ESP32.
 * Evaluation of system performance in terms of response time, accuracy, and user accessibility.
 
-**Target Hardware**
+## 4. Target Hardware
 
 * Raspberry Pi 5 (with ip camera for image capture and processing)
 * ESP32 microcontroller (for IoT control and communication)
 * WiFi-enabled prototype devices (e.g., smart light, fan, temperature controller)
 * Power supply units and safety enclosures for all modules
 
-**Constraints**
+## 5. Constraints
 
 The system design must consider the following constraints:
 
@@ -37,4 +37,3 @@ The system design must consider the following constraints:
 * Safety: Electrical connections and enclosures must comply with basic electrical safety standards to prevent hazards.
 * Camera Privacy: Indicator when camera is active; no data recording or transmission
 * Testing Protocol: Comprehensive safety testing before live demonstrations
-
