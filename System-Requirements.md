@@ -29,7 +29,7 @@ The system includes:
 
 ## 4. System Architecture
 
-## 4.1 Image Capture Layer
+### 4.1 Image Capture Layer
 
 * Reads video stream from an IP camera.
   * Continuously captures video data from a configurable IP camera source.
@@ -37,7 +37,7 @@ The system includes:
 * Processes frames on Raspberry Pi using OpenCV.
   * Each video frame is processed locally on the Raspberry Pi using OpenCV for efficiency.
 
-## 4.2 Eye-Tracking & Gesture Layer
+### 4.2 Eye-Tracking & Gesture Layer
 
 * Detects face, eyes, and iris using MediaPipe Face Mesh.
   * Uses MediaPipe Face Mesh to accurately locate facial features and eye landmarks.
@@ -48,7 +48,7 @@ The system includes:
 * Produces high-level events such as LOOK_LEFT, LOOK_RIGHT, SHORT_BLINK, LONG_BLINK.
   * Converts low-level detections into meaningful system events.
 
-## 4.3 Smart Home Control Layer
+### 4.3 Smart Home Control Layer
 
 * Maps gesture events to navigation or device-control actions.
   * Associates detected gestures with specific user interface or device commands.
@@ -96,39 +96,39 @@ The system includes:
 
 ## 7. Functional Requirements
 
-## 7.1 Camera Input
+### 7.1 Camera Input
 
 * Reads video from a configurable IP camera stream.
 
 * Displays an error message if the connection fails.
 
-## 7.2 Face & Eye Detection
+### 7.2 Face & Eye Detection
 
 * Detects a single user's face and extracts eye/iris landmarks.
 
-## 7.3 Gaze Direction
+### 7.3 Gaze Direction
 
 * Classifies gaze into LEFT, RIGHT, CENTER, UP, or DOWN.
 
 * Generates events when a gaze direction remains stable.
 
-## 7.4 Blink Detection
+### 7.4 Blink Detection
 
 * Recognizes short blinks as quick-action gestures.
 
 * Recognizes long blinks as confirmation gestures.
 
-## 7.5 Debug Logging
+### 7.5 Debug Logging
 
 * Periodically logs FPS, gaze state, and gesture events.
 
-## 7.6 Optional GUI
+### 7.6 Optional GUI
 
 * Displays the camera feed with overlay information.
 
 * Supports exit via keyboard.
 
-## 7.7 Smart Home Interaction
+### 7.7 Smart Home Interaction
 
 * Converts gestures into actions such as navigation or toggling devices.
 
@@ -136,7 +136,7 @@ The system includes:
 
 * Smart TV control may include channel switching, volume adjustment, or power toggling.
 
-## 7.8 Manual Command Mode
+### 7.8 Manual Command Mode
 
 * Allows users to issue commands manually through text input.
 
