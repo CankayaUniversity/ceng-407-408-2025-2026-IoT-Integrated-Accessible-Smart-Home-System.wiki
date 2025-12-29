@@ -23,7 +23,7 @@ The scope of this project includes:
 
 **Target Hardware**
 
-* Raspberry Pi 4 (with camera module for image capture and processing)
+* Raspberry Pi 5 (with ip camera for image capture and processing)
 * ESP32 microcontroller (for IoT control and communication)
 * WiFi-enabled prototype devices (e.g., smart light, fan, temperature controller)
 * Power supply units and safety enclosures for all modules
