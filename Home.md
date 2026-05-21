@@ -13,4 +13,4 @@ This project aims to design and implement an innovative home automation control 
 ## Report
 - [CENG407 Project Report (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/blob/main/CENG407%20Project%20Report.pdf)
 
-- [CENG408 Project Report (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/blob/main/CENG408%20Project%20Report.pdf)
+- [CENG 408 Project Report (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/blob/main/CENG%20408%20Project%20Report.pdf)
