@@ -12,3 +12,4 @@ Welcome to the ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-Syste
 - [09. Conclusion & Future Work](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/wiki/09.-Conclusion-%26-Future-Work)
 - [10. YouTube Video](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/wiki/10.-YouTube-Video)
 - [11. Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/wiki/11.-Project-Presentation)
+- [12.Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-IoT-Integrated-Accessible-Smart-Home-System/wiki/12.-Test-Plan)
